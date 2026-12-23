@@ -48,6 +48,8 @@ public class Main4 {
 }
 	private static void exit() {
 		// TODO Auto-generated method stub
+		System.out.println("Bye bruvh!!!");
+		System.exit(0);
 		
 	}
 	private static void printAllStudentsData() {
